@@ -1,0 +1,103 @@
+<!doctype html><html lang="tr"><head><meta name="color-scheme" content="only light"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Candaş Temizlik | Düzce’de Ev ve Ofis Temizliği</title><link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css?v=12"><style>
+.service{display:flex;flex-direction:column;overflow:hidden;min-width:0;border-radius:20px;background:white;box-shadow:0 5px 22px #12336815}
+#cards .service button{box-shadow:none;border-radius:0;width:100%;transform:none}
+#cards .service button:first-child{flex:1}
+#cards .service .included{display:flex;flex:0 0 auto;align-items:center;flex-direction:row;justify-content:center;gap:7px;font-size:15px;min-height:48px;border-top:1px solid #cdebf1;background:#eafbfd;color:#0c265c;text-align:center}
+#cards .included svg{color:#cb0058;width:18px;height:18px;stroke-width:2.5;transition:transform .24s}
+#cards .included[aria-expanded=true] svg{transform:rotate(180deg)}
+#cards .service .included:is(:hover,[aria-expanded=true]){background:#cff6fa}
+@media(max-width:360px){#cards .service .included{gap:4px;font-size:14px}#cards .service .regular{padding:14px 10px;gap:5px}}
+#cards button:focus-visible{outline:3px solid #00788c;outline-offset:-4px}
+.recurring,.scope{grid-column:1/-1}
+#cards .regular{margin:0;max-width:none;align-items:center;flex-direction:row;justify-content:space-between;padding:16px 20px;gap:12px}
+#cards .regular strong,#cards .regular b{width:auto;min-height:0;margin:0;padding:0;flex:none}
+.scope{order:7;text-align:left;border-radius:18px;background:#edfafd;padding:22px 5%;color:var(--ink)}
+.scope h3{font-size:19px;margin-bottom:12px}
+.scope ul{margin:0;list-style:none;padding:0}
+.scope li{position:relative;line-height:1.5;padding-left:26px;color:#314669}
+.scope li+li{margin-top:8px}
+.scope li:before{content:'✓';position:absolute;left:0;font-weight:bold;color:#007c83}
+#scope-4{order:9}
+@media(max-width:1000px){#scope-0,#scope-1{order:3}}
+@media(prefers-reduced-motion:no-preference){.scope:not([hidden]){animation:scopeIn .28s ease-out}@keyframes scopeIn{from{opacity:.25;transform:translateY(-5px)}}}
+</style></head>
+<body id="bas"><svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="phone" viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2a16 16 0 007 7l2-3 5 2v4q0 2-3 1C9 20 4 15 3 6q0-3 1-3Z"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M4 17A10 10 0 111 22L2 22Z" opacity="0"/><path d="M3.5 17.2a10 10 0 113.6 3.5L2 22Z"/><use href="#phone" transform="translate(5.4 5.4) scale(.55)" fill="currentColor"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1116 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></symbol>
+<symbol id="stars" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M12 4Q13 16 24 17Q13 18 12 30Q11 18 0 17Q11 16 12 4M25 0Q26 7 32 8Q26 9 25 16Q24 9 18 8Q24 7 25 0M25 20Q26 25 30 26Q26 27 25 32Q24 27 20 26Q24 25 25 20"/></symbol></svg>
+<header><div class="demo"><span>✦ &nbsp; Örnek Tasarımdır &nbsp; ✦</span><a href="tel:+905344516381"><svg><use href="#phone"/></svg>0534 451 63 81</a></div><div class="bar wrap"><a href="#bas"><img src="logo.png" alt="Candaş Temizlik"></a>
+<nav><a href="#bas" class="active">Ana Sayfa</a><a href="#hizmet">Hizmetlerimiz</a><a href="#hakkimizda">Hakkımızda</a><a href="#fark">Öncesi & Sonrası</a><a href="#bolge">Bölgeler</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a></nav>
+<button class="btn call" id="service" aria-haspopup="dialog"><svg viewBox="0 0 28 24" aria-hidden="true"><path d="M4 17H2V5h15v12H9m8-10h5l4 6v4h-2m-7 0h2m-2-5h8"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="21.5" cy="17.5" r="2.5"/><path d="M9.5 6.6Q10 10 13 10.5Q10 11 9.5 14Q9 11 6 10.5Q9 10 9.5 6.6" stroke-width="1.5"/></svg>Temizlik Talebi</button><button id="menu" aria-label="Menü" aria-expanded="false">☰</button></div></header>
+<main><section class="hero"><div class="art"></div><div class="bubbles" aria-hidden="true"></div>
+<div class="wrap intro"><div class="location"><svg><use href="#pin"/></svg>Düzce ve çevresinde</div>
+<h1>Düzce’de tertemiz<br><em>bir başlangıç!<svg><use href="#stars"/></svg></em></h1>
+<p>Temizliği bize bırakın, sevdiklerinize<br> daha fazla zaman ayırın.</p>
+<div class="actions"><button class="btn" id="book"><svg><use href="#cal"/></svg>Hemen Randevu Al</button><a class="btn border" href="#hizmet">Hizmetlerimiz <svg><path d="m5 8 7 7 7-7"/></svg></a></div></div>
+<svg class="wave" preserveAspectRatio="none" viewBox="0 0 1440 90"><path fill="#00c2d7" d="M0 3Q230 100 690 52T1440 28V90H0Z"/><path fill="white" d="M0 16Q260 103 710 55T1440 44V90H0Z"/></svg></section>
+<section class="wrap block" id="hizmet"><h2>Hizmetlerimiz</h2><div id="cards"></div></section>
+<section id="hakkimizda" class="block"><div class="wrap story">
+<div><h2>Hakkımızda</h2>
+<p>Candaş Temizlik olarak Düzce ve çevresinde evleri ve iş yerlerini temizliyoruz. Taşınmadan önce boş dairenizi hazırlıyor, tadilat sonrası kalan tozları ve lekeleri gideriyoruz.</p>
+<p>Kimi evde mutfağa daha fazla zaman ayırmak gerekiyor, kimi ofiste ise çalışma saatlerine göre plan yapmak. Bu yüzden önce sizi dinliyor, temizlik planını birlikte oluşturuyoruz.</p>
+<a href="#yolculuk">Temizlik yolculuğunu keşfedin ↓</a></div>
+<section id="neden"><h2>Neden Candaş Temizlik?</h2>
+<ul><li><strong>Önceliklerinize göre temizlik</strong>Özellikle ilgilenmemizi istediğiniz alanları randevu öncesinde belirliyoruz.</li>
+<li><strong>Baştan belli olan fiyat</strong>Yapılacak işleri ve ücreti temizliğe gelmeden önce konuşuyoruz.</li>
+<li><strong>Size uygun bir takvim</strong>Tek seferlik temizlik veya düzenli ziyaretler için size uygun günleri birlikte seçiyoruz.</li></ul></section>
+</div></section>
+<section id="fark" class="block"><div class="wrap split"><div><h2>Öncesi & Sonrası</h2><p>Mutfağınızda temizliğin farkını görmek için çizgiyi sağa ve sola kaydırın.</p><small>Görseller temsilidir.</small></div>
+<div class="slider"><img src="5.webp" alt="Temiz mutfak"><img src="4.webp" alt="Temizlik öncesi mutfak"><b>Öncesi</b><b>Sonrası</b><div class="line"><span>↔</span></div><input type="range" value="50" aria-label="Öncesi ve sonrası karşılaştırması"></div></div></section>
+<section class="block" id="yolculuk"><div class="wrap">
+<h2>Temizlik yolculuğu</h2>
+<p>Ev temizliğinde neler yaptığımızı oda oda keşfedin.</p>
+<div class="rooms" role="group" aria-label="Temizlik alanı">
+<button aria-pressed="true" aria-controls="oda">Odalar</button><button aria-pressed="false" aria-controls="oda">Mutfak</button><button aria-pressed="false" aria-controls="oda">Banyo</button>
+</div>
+<div id="oda" aria-live="polite" aria-atomic="true">
+<div><h3>Odalar ve salon</h3><p>Mobilyaların ve rafların tozunu alıyoruz. Ardından yerleri süpürüp siliyoruz.</p></div>
+<div hidden><h3>Mutfak</h3><p>Dolapların dış yüzeylerini siliyor, ocaktaki yağ lekelerini temizliyoruz. Tezgâhı ve evyeyi silerek mutfağı kullanıma hazırlıyoruz.</p></div>
+<div hidden><h3>Banyo ve tuvalet</h3><p>Lavaboyu, muslukları ve duş alanını temizliyoruz. Tuvaleti dezenfekte edip zemini siliyoruz.</p></div></div>
+</div></section>
+<section class="wrap block" id="surec">
+<h2>Nasıl çalışıyoruz?</h2>
+<ol class="steps">
+<li><i><svg><use href="#wa"/></svg></i><div><h3>Mesaj gönderin veya arayın</h3><p>İhtiyacınız olan hizmeti, ilçenizi ve alanın büyüklüğünü bize iletin.</p></div></li>
+<li><i><svg><use href="#cal"/></svg></i><div><h3>Fiyatı ve günü netleştirelim</h3><p>Yapılacak işleri konuşalım, fiyatı ve size uygun randevu saatini birlikte belirleyelim.</p></div></li>
+<li><i><svg viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v11H3ZM9 21v-7h6v7"/></svg></i><div><h3>Temizliğe gelelim</h3><p>Kararlaştırdığımız gün ve saatte adresinize gelip temizliğe başlayalım.</p></div></li>
+</ol><button class="btn request"><svg><use href="#cal"/></svg>Randevu Talebi Oluştur</button>
+</section>
+<section class="block" id="bolge"><div class="wrap area">
+<div><div class="location"><svg><use href="#pin"/></svg>Düzce ve çevresi</div><h2>Hangi ilçedesiniz?</h2><p>İlçenizi seçerek bölgeniz için fiyat ve uygunluk sorabilirsiniz.</p></div>
+<div class="towns" aria-label="İlçe seçimi"></div>
+</div></section>
+<section class="block wrap" id="sss"><h2>Sık sorulan sorular</h2>
+<details><summary>Fiyat almak için hangi bilgiler gerekli?</summary><p>İlçenizi, hizmet türünü ve yaklaşık metrekareyi yazın. Ev için oda sayısını, ofis için çalışma saatlerini de eklerseniz size daha net bilgi verebiliriz.</p></details>
+<details><summary>İnşaat sonrası temizlik için nasıl teklif alabilirim?</summary><p>İnşaat Temizliği seçeneğini işaretleyin. Boya, harç veya yoğun toz bulunan alanları notunuza ekleyin. WhatsApp açıldığında bu alanların fotoğraflarını da gönderebilirsiniz.</p></details>
+<details><summary>Taşınmadan önce hangi hizmeti seçmeliyim?</summary><p>Eviniz boşsa Boş Daire Temizliği seçeneğini kullanın. Yeni bir tadilat yapıldıysa bunu da belirtin. Böylece temizlik kapsamını taşınma gününden önce birlikte planlayabiliriz.</p></details>
+<details><summary>Düzenli temizlik talebi oluşturabilir miyim?</summary><p>Evet. Düzenli Temizlik seçeneğiyle eviniz veya işyeriniz için hangi sıklıkta hizmet istediğinizi ve tercih ettiğiniz günleri iletebilirsiniz.</p></details>
+<details><summary>Gün seçtiğimde randevum kesinleşir mi?</summary><p>Seçtiğiniz gün tercih olarak iletilir. WhatsApp’tan mesajınızı gönderdikten sonra tarih ve saati karşılıklı onayladığımızda randevunuz kesinleşir.</p></details>
+</section>
+<section id="iletisim" class="block wrap"><h2>İletişim</h2><p>Düzce ve çevresinde fiyat ve randevu bilgisi için bize ulaşın.</p><div class="actions"><a class="btn" href="tel:+905344516381"><svg><use href="#phone"/></svg>0534 451 63 81</a><a class="btn green" href="https://wa.me/905344516381"><svg><use href="#wa"/></svg>WhatsApp</a></div></section></main>
+<footer>Candaş Temizlik · Düzce &nbsp; | &nbsp; Örnek Tasarımdır</footer>
+<aside><a href="tel:+905344516381" aria-label="Hemen ara"><svg><use href="#phone"/></svg></a><a class="green" href="https://wa.me/905344516381" aria-label="WhatsApp ile yaz"><svg><use href="#wa"/></svg></a></aside>
+<dialog aria-labelledby="title">
+<button id="close" aria-label="Kapat">×</button><h3 id="title">Temizlik talebi</h3>
+<form id="plan">
+<div id="first">
+<fieldset><legend>Hangi hizmetleri istersiniz?</legend><small>Birden fazla hizmet seçebilirsiniz.</small><div id="choice"></div></fieldset>
+<label>İlçe<select id="town"><option value="">İlçe seçin</option></select></label>
+<button type="button" class="btn" id="next">Detaylara geç →</button>
+</div>
+<div id="second" hidden>
+<button id="prev" type="button">← Seçimleri düzenle</button>
+<p id="summary"></p>
+<div class="pair"><label>Gün<input type="date"></label><label>Saat aralığı<select id="slot"><option value="">Fark etmez</option><option>Sabah</option><option>Öğle</option><option>Öğleden sonra</option><option>Akşam</option></select></label></div>
+<div class="pair"><label>Alan (m²)<input id="size" type="number" min="1" max="99999" inputmode="numeric" placeholder="Örn. 100"></label><label>Mahalle<input id="district" maxlength="55" placeholder="Mahalle adı"></label></div>
+<label>Eklemek istedikleriniz<textarea id="note" rows="2" maxlength="350" placeholder="Örn. 3+1, mutfak ve camlar öncelikli"></textarea></label>
+<small>Bu adım isteğe bağlı. Mesajı WhatsApp’ta kontrol edip gönderebilirsiniz.</small>
+<a class="btn green" id="send" target="_blank" rel="noopener noreferrer"><svg><use href="#wa"/></svg>WhatsApp’ta devam et</a>
+<small>Randevunuz işletmenin onayıyla kesinleşir.</small>
+</div></form></dialog>
+<script src="cards12.js"></script></body></html>
